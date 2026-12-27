@@ -9,6 +9,7 @@
 //! - [`app`] holds the snippet and the HTTP routes.
 //! - [`http`] is the small HTTP/1.1 server the routes run on.
 
+pub mod app;
 pub mod http;
 pub mod report;
 pub mod store;
