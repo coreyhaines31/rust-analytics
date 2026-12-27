@@ -252,7 +252,7 @@ pub fn escape_html(s: &str) -> String {
 
 /// One table row with a proportional bar; `max` is the largest count in the table.
 fn bar_row(label: &str, n: u64, max: u64) -> String {
-    let pct = if max == 0 { 0 } else { n * 100 / max };
+    let pct = (n * 100).checked_div(max).unwrap_or(0);
     format!(
         "<tr><td>{}</td><td class=n>{n}</td><td class=bar><span style=\"width:{pct}%\"></span></td></tr>\n",
         escape_html(label)
