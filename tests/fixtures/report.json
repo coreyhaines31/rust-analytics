@@ -1,0 +1,25 @@
+{
+  "from": "2026-12-24",
+  "to": "2026-12-26",
+  "pageviews": 5,
+  "days": [
+    { "date": "2026-12-24", "pageviews": 2 },
+    { "date": "2026-12-25", "pageviews": 1 },
+    { "date": "2026-12-26", "pageviews": 2 }
+  ],
+  "top_pages": [
+    { "path": "/", "pageviews": 3 },
+    { "path": "/blog", "pageviews": 1 },
+    { "path": "/pricing", "pageviews": 1 }
+  ],
+  "top_referrers": [
+    { "referrer": "news.ycombinator.com", "pageviews": 2 }
+  ],
+  "top_campaigns": [
+    { "campaign": "winter-sale", "pageviews": 2 }
+  ],
+  "events": [
+    { "name": "signup", "count": 2 },
+    { "name": "download", "count": 1 }
+  ]
+}
