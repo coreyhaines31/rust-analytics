@@ -10,4 +10,5 @@
 //! - [`http`] is the small HTTP/1.1 server the routes run on.
 
 pub mod http;
+pub mod report;
 pub mod store;
